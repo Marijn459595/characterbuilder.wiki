@@ -2,9 +2,9 @@
 
 This repository houses the frontend of my character builder application.
 
-This application is hosted by Vercel at https://characterbuilder-five.vercel.app/, but cannot be accessed because the API and database are hosted locally.
+This application is [hosted by Vercel](https://characterbuilder-five.vercel.app/), but cannot be fully utilized because the API and database are hosted locally.
 
-The backend API has its own GitHub repository at https://github.com/Marijn459595/DungeonsAndDragonsAPI
+The backend API has [its own GitHub repository](https://github.com/Marijn459595/DungeonsAndDragonsAPI)
 
 # Learning Outcomes
 
