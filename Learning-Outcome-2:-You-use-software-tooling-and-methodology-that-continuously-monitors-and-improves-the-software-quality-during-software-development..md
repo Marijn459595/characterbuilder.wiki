@@ -1,4 +1,4 @@
-# You use software tooling and methodology that continuously monitors and improve the software quality during software development.
+# You use software tooling and methodology that continuously monitors and improves the software quality during software development.
 
 ## Tooling and methodology
 
