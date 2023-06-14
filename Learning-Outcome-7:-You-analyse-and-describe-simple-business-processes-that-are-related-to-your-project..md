@@ -11,3 +11,7 @@ Business processes during which the software that you are developing will be use
 **Or**
 
 Business processes needed for the success of your software development project (e.g., product release, market release, financial assurance).
+
+# Evidence
+
+![Flowchart Application Process](https://github.com/Marijn459595/characterbuilder/assets/78910777/ec297807-b2ba-43c3-a553-763f0f5b1eb5)
