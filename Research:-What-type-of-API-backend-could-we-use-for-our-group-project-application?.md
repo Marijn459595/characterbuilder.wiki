@@ -76,7 +76,7 @@ Cons:
 
 ## What is Backend-as-a-Service?
 
-Backend-as-a-Service (BaaS) is a cloud service model in which developers outsource all the behind-the-scenes aspects of a web or mobile application so that they only have to write and maintain the front end. Using a BaaS, you will outsource running and maintaining servers to a third party and focus on the front-end or client-side development. [(What is BaaS?, n.d.)](gb/learning/serverless/glossary/backend-as-a-service-baas/)
+Backend-as-a-Service (BaaS) is a cloud service model in which developers outsource all the behind-the-scenes aspects of a web or mobile application so that they only have to write and maintain the front end. Using a BaaS, you will outsource running and maintaining servers to a third party and focus on the front-end or client-side development. [(What is BaaS?, n.d.)](https://www.cloudflare.com/en-gb/learning/serverless/glossary/backend-as-a-service-baas/)
 
 ## What are the pros and cons of Backend-as-a-Service?
 
