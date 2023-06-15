@@ -2,7 +2,7 @@
 
 This is the file download for a pdf of the research, but you can also read it below.
 
-[Onderzoek Microservices.docx](https://github.com/Marijn459595/characterbuilder/files/11754705/Onderzoek.Microservices.docx)
+[Onderzoek Microservices.pdf](https://github.com/Marijn459595/characterbuilder/files/11755119/Onderzoek.Microservices.pdf)
 
 # What type of API backend could we use for our group project application?
 
