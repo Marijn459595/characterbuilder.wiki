@@ -103,3 +103,26 @@ Recently, a significant security issue surfaced within the Minecraft modding com
 
 In conclusion, file download security is a shared responsibility between developers and users. While developers play a crucial role in implementing safeguards and best practices, users must also remain vigilant and take precautions to ensure their safety when downloading files. The potential risks and implications of compromised file downloads can be severe, as evidenced by real-world examples such as the recent incident in the Minecraft modding community.
 Everyone needs to exercise caution and mindfulness in their online activities. Users should be wary of malicious attempts to trick them into downloading harmful files, and developers must prioritise secure coding practices and implement measures to protect against common security threats. By working together, developers and users can foster a safer digital environment.
+
+## Bibliography
+
+(n.d.). From Cambridge Dictionary: https://dictionary.cambridge.org/
+
+Baker, K. (2023, April 17). Fileless Malware Explained. From Crowdstrike: https://www.crowdstrike.com/cybersecurity-101/malware/fileless-malware/
+
+File Integrity Monitoring Definition. (n.d.). From Beyond Trust: https://www.beyondtrust.com/resources/glossary/file-integrity-monitoring
+
+June 2023 - Infected mods detection tool. (2023, June 13). From CurseForge: https://support.curseforge.com/en/support/solutions/articles/9000228509-june-2023-infected-mods-detection-tool/
+
+OWASP Secure Coding Practices. (n.d.). From OWASP: https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/
+
+SSH File Transfer Protocol. (2023, May 25). From Wikipedia: https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
+
+What is a "Drive-By" Download? (n.d.). From McAfee: https://www.mcafee.com/learn/drive-by-download/#:~:text=A%20drive%2Dby%20download%20refers,and%20has%20a%20security%20flaw.
+
+What Is a Zero-Day Exploit? (n.d.). From Trellix: https://www.trellix.com/en-us/security-awareness/cybersecurity/what-is-a-zero-day-exploit.html
+
+What is spoofing? Spoofing definition. (n.d.). From MalwareBytes: https://www.malwarebytes.com/spoofing#:~:text=Spoofing%20is%20when%20someone%20or,steal%20data%2C%20or%20spread%20malware.
+
+Yasar, K. (n.d.). man-in-the-middle attack (MitM). From TechTarget: https://www.techtarget.com/iotagenda/definition/man-in-the-middle-attack-MitM
+
