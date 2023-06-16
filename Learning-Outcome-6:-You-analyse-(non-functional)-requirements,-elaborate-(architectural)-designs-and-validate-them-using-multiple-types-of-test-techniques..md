@@ -8,6 +8,16 @@ You apply user acceptance testing and stakeholder feedback to validate the quali
 
 I have done multiple user tests to improve my website. You'll be able to read more about these user tests below. Apart from these user tests, I have also done other things to improve the design of my website. I have separated the page into a few details components, allowing the user to collapse and expand these components to clear the page slightly when it gets too cluttered. This will likely not happen as the page is relatively small in size, but this has also been done to future-proof the page for when more information will be added to it, allowing me to maintain the clarity of the page more easily. I also have a download button on the page that downloads your character as a text file to your desktop, allowing you to view it whenever you like. This button has a confirmation tied to it so that you cannot accidentally download the file, as allowing the user to download a file accidentally would mean they would be able to not know they are downloading something and then accidentally having downloaded a virus. This is why it was important to me that there at least be some confirmation before starting the download.
 
+## C4 model diagrams
+
+### Level 1: System context diagram
+
+![C4 System Context Diagram](https://github.com/Marijn459595/characterbuilder/assets/78910777/679a23b8-eccc-48c5-ade2-a2d59365490b)
+
+### Level 2: Container diagram
+
+![C4 Container Diagram](https://github.com/Marijn459595/characterbuilder/assets/78910777/6f0b4331-3a1d-471f-9891-b195d2d99259)
+
 ## User tests
 
 ### Romy
