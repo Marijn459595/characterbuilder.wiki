@@ -12,23 +12,41 @@ I have done multiple user tests to improve my website. You'll be able to read mo
 
 ### Romy
 
-Positive:
-- The website is clear, even for people who don't have a lot of experience with Dungeons and Dragons
-- The website is user-friendly, giving beginners the information they need without making it feel like a tutorial to more experienced users
-
-Negative:
 - The website doesn't show how many proficiencies you can choose
 
 ### Coen
 
-Positive:
-- The website looks nice
-
-Negative:
 - The website is not clear for someone who doesn't have any experience with Dungeons and Dragons
 - The website doesn't tell you how many proficiencies you can choose and what decides the amount
 - The website doesn't have a lot of colours
 
 ### What I did with the feedback I received
 
-Firstly, I added a label showing how many proficiencies you can choose and how many of those you have chosen so far. I also added labels to clarify other parts of the website, like what to do with the stats you have rolled and what decides the number of proficiencies.
+- I added a label showing how many proficiencies you can choose and how many of those you have chosen so far
+- I added labels to clarify other parts of the website, like what to do with the stats you have rolled and what decides the number of proficiencies.
+
+### Thom
+
+- It isn't immediately clear how to fill in the stats, a drag & drop would be easier
+- There is no button to clear all fields and start making a new character
+- You can fill in stats you didn't roll
+- Add a button for other ways of rolling stats, like point buy or standard array
+- Add the stat that decides the skill's modifier to the skill label
+
+### Stefan
+
+- Not immediately clear how to fill in stats
+- No check that the stats you filled in are the stats you actually rolled for
+- You can keep changing anything you want, but you can't reroll stats, this is a good thing
+
+### What I did with the feedback I received
+
+- I added a button for standard array
+- I added a button to reload the page, clearing all fields
+- I added the name of the corresponding stat to each skill
+
+### What I could do with this feedback in the future
+
+- Add a button and system for point buy
+- Make the rolled stats drag & drop-able to the actual stats instead of allowing the user to fill them in manually
+- Add a check that the stats you are filling in are the actual stats you rolled
