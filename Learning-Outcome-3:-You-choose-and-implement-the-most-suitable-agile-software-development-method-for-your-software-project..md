@@ -54,4 +54,4 @@ However, if a change becomes necessary during development, it is customary to do
 
 If the change request is approved, it may require revisiting and modifying the affected phases, starting from the design phase and progressing through implementation, testing, and deployment. This involves revising the existing design, adapting implementation code, retesting affected components, and ensuring compatibility with the deployed system. The careful management of changes is vital to maintain alignment within the waterfall model's sequential structure and ensure successful project outcomes.
 
-As the waterfall model is not an agile method, agile principles are not part of this method.
+As the waterfall model is not an agile method, listing the most important agile principles is not necessary.
