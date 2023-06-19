@@ -95,3 +95,42 @@ To ensure that your ethical considerations align with those of other software en
 
 ## Which ethical aspects play a role in your project? 
 
+### Fairness and bias
+
+It is important to pay attention to potential biases and ensure that the character builder application is designed and implemented in a fair and unbiased manner. Algorithms used for generating character attributes, such as race or class suggestions, should not perpetuate stereotypes or discriminate against any particular group of individuals.
+
+### Accessibility and inclusivity
+
+It is important to design and develop the application with accessibility in mind to ensure it can be used by individuals with disabilities. Consider the needs of users with different abilities, including visual impairments, hearing impairments, or motor disabilities, and strive to provide an inclusive experience.
+
+### Intellectual property
+
+Since the application uses third party content, it is important to respect intellectual property rights and avoid any unauthorized use or distribution of copyrighted content. The application must not infringe upon the rights of others, including art assets, character names, or any other protected materials.
+
+## Do you foresee ethical conflicts caused by your software? What kind of?
+
+### The elephant in the room: Use of the word 'race'
+
+The application works within the context of the pre-defined rules for Dungeons & Dragons 5th Edition character creation. In this game, your character has a race. Race is a bit of a hot topic regarding ethics in our current day and age, and even though the application uses fantasy races and not real-world races, there will always be the issue of calling it races.
+
+### Accessibility and user experience
+
+Ethical concerns can arise if the application is not accessible to individuals with disabilities. It's important to consider accessibility guidelines and make efforts to provide an inclusive user experience that accommodates diverse needs.
+
+### Intellectual property rights
+
+Since the software incorporates copyrighted content, in this case game-related materials, ethical conflicts can arise if proper permissions or licenses are not obtained. Respecting intellectual property rights is crucial to avoid legal and ethical issues. As of writing this and creating this application, express permission has been granted by Wizards of the Coast LLC for anyone to use the data in the Player's Handbook in any way.
+
+## Can you do something to avoid or minimize these conflicts? 
+
+### Use of the word 'race'
+
+As Dungeons & Dragons 5th Edition uses the word 'race', there is not much I can do to change this word without making the application confusing to use. In the recent playtests for OneD&D, the next edition of Dungeons & Dragons, the word 'lineage' is being used as a substitute for 'race'.
+
+### Accessibility and user experience
+
+In order to minimize problems with disabilities and other limitations, I have not used any colours in my application. This allows people who are colour-blind to also use the application as normal. Other things that could be improved upon are the ability to read out on-screen text or allowing the user to change the font size, making text larger and thus easier to read.
+
+### Intellectual property rights
+
+As the software incorporates copyrighted content, the allowance Wizard of the Coast LLC has distributed to make use of this content is entirely up to their discretion. This means that they are entirely within their right to change their Open Gaming License (OGL) terms & conditions, disallowing this type of use of the content. Recently, this has been a bit of a hot topic in the Dungeons & Dragons community, as there were plans to change the OGL, but thanks to community backlash Wizards of the Coast LLC backed down and changed their policies to be more lenient, allowing this type of content.
