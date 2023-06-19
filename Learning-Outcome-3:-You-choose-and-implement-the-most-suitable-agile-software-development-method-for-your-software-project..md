@@ -53,3 +53,5 @@ In the waterfall model, accommodating changes or modifications to requirements o
 However, if a change becomes necessary during development, it is customary to document it as a change request or a new set of requirements. This change request undergoes a formal evaluation that considers its impact on project schedule, budget, and overall objectives. Factors such as change complexity, potential risks, and resource availability are assessed.
 
 If the change request is approved, it may require revisiting and modifying the affected phases, starting from the design phase and progressing through implementation, testing, and deployment. This involves revising the existing design, adapting implementation code, retesting affected components, and ensuring compatibility with the deployed system. The careful management of changes is vital to maintain alignment within the waterfall model's sequential structure and ensure successful project outcomes.
+
+As the waterfall model is not an agile method, agile principles are not part of this method.
