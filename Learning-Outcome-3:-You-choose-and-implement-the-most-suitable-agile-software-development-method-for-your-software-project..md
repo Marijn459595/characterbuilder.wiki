@@ -16,19 +16,19 @@ While most user stories are unassigned, the subtasks of a story have been assign
 
 In Scrum, the most important agile principles are:
 
-02) Welcome changing requirements, even late in development. Scrum harnesses change for the customer’s competitive advantage.
+02 Welcome changing requirements, even late in development. Scrum harnesses change for the customer’s competitive advantage.
 
-03) Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
+03 Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
 
-11) The best architectures, requirements, and designs emerge from self-organizing teams.
+11 The best architectures, requirements, and designs emerge from self-organizing teams.
 
-12) At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behaviour accordingly.
+12 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behaviour accordingly.
 
 In Kanban, the most important agile principles are:
 
-08) Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+08 Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
 
-10) Simplicity–the art of maximizing the amount of work not done–is essential.
+10 Simplicity–the art of maximizing the amount of work not done–is essential.
 
 ## Extreme Programming
 
@@ -38,11 +38,11 @@ XP, in contrast to SCRUM, tells people precisely how to work instead of just giv
 
 In Extreme Programming, the most important agile principles are:
 
-05) Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+05 Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
 
-06) The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+06 The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
 
-09) Continuous attention to technical excellence and good design enhances agility.
+09 Continuous attention to technical excellence and good design enhances agility.
 
 ## Waterfall
 
