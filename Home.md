@@ -23,3 +23,9 @@ The backend API has [its own GitHub repository](https://github.com/Marijn459595/
 [7) You analyse and describe simple business processes that are related to your project.](https://github.com/Marijn459595/characterbuilder/wiki/Learning-Outcome-7:-You-analyse-and-describe-simple-business-processes-that-are-related-to-your-project.)
 
 [8) You act in a professional manner during software development and learning.](https://github.com/Marijn459595/characterbuilder/wiki/Learning-Outcome-8:-You-act-in-a-professional-manner-during-software-development-and-learning.)
+
+# Research
+
+[What type of API backend could we use for our group project application?](https://github.com/Marijn459595/characterbuilder/wiki/Research:-What-type-of-API-backend-could-we-use-for-our-group-project-application%3F)
+
+[How to promote digital file download security](https://github.com/Marijn459595/characterbuilder/wiki/Research:-How-to-promote-digital-file-download-security)
