@@ -8,8 +8,17 @@ You are aware of the most popular agile methods and their underlying agile princ
 
 We have been working with the Agile Scrum method for the group project. We have been working in different sprints, with a sprint planning at the start and a sprint review and retrospective at the end of each sprint. We have been working with our product owners to refine every user story and then worked with them to decide which user stories would be worked on during that sprint. We needed multiple refinement meetings to refine every user story, but in the end, we did refine every story. We have a total of 21 user stories for our project. These user stories are divided into multiple columns on a Kanban board. The column "Backlog" is for user stories that are part of the project but have not yet been worked on in the current sprint. The column "To Do" is for user stories that are part of the current sprint but haven't been started yet. The column "Doing" is for user stories currently being worked on. The column "Review" is for user stories that have been completed but haven't been shown to the product owners yet, and the column "Done" is for user stories that have been completed and approved by the product owners. At the start of each day, our team does a standup, where everyone tells each other what they have been working on, what they will work on today, and what problems they are running into. This way, the entire team always has some idea of what everyone is working on, and if you run into problems, the rest of the team will hear about this before it becomes too much of a time-sink.
 
+![image](https://github.com/Marijn459595/characterbuilder/assets/78910777/0c81e712-ece8-4941-8efe-0a5909a3510f)
+Our kanban board
+
+
+
 ## Extreme Programming
 
 Extreme Programming (XP) is an agile software development framework that aims to produce higher-quality software and higher quality of life for the development team. XP is the most specific of the agile frameworks regarding appropriate engineering practices for software development ([Agile Alliance](https://www.agilealliance.org/glossary/xp/#q=~(infinite~false~filters~(postType~(~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'xp))~searchTerm~'~sort~false~sortDirection~'asc~page~1)))
 
 XP, in contrast to SCRUM, tells people precisely how to work instead of just giving them a framework for planning their projects. For example, XP tells its users to write tests before development starts; XP tells its users to continuously integrate their code into the main application in small chunks instead of waiting for a big merge. This way, XP promises to help people better manage their applications. Other vital principles in XP are pair programming and collective code ownership. Pair programming means that two developers work simultaneously on the same code base, with one actively writing the code and the other observing and chiming in where needed. This promotes knowledge sharing and better code as constant peer reviews are done. Collective code ownership is about how everyone in the project is the owner of the code, meaning anyone can work on any of the application's code, and no one person is responsible for the entire project.
+
+## Waterval
+
+What is waterval?
