@@ -15,13 +15,19 @@ While most user stories are unassigned, the subtasks of a story have been assign
 ![image](https://github.com/Marijn459595/characterbuilder/assets/78910777/9ccf756c-89e0-4004-acaa-41792200b8f3)
 
 In Scrum, the most important agile principles are:
+
 02) Welcome changing requirements, even late in development. Scrum harnesses change for the customer’s competitive advantage.
+
 03) Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
+
 11) The best architectures, requirements, and designs emerge from self-organizing teams.
-12) At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
+
+12) At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behaviour accordingly.
 
 In Kanban, the most important agile principles are:
+
 08) Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+
 10) Simplicity–the art of maximizing the amount of work not done–is essential.
 
 ## Extreme Programming
@@ -31,11 +37,14 @@ Extreme Programming (XP) is an agile software development framework that aims to
 XP, in contrast to SCRUM, tells people precisely how to work instead of just giving them a framework for planning their projects. For example, XP tells its users to write tests before development starts; XP tells its users to continuously integrate their code into the main application in small chunks instead of waiting for a big merge. This way, XP promises to help people better manage their applications. Other vital principles in XP are pair programming and collective code ownership. Pair programming means that two developers work simultaneously on the same code base, with one actively writing the code and the other observing and chiming in where needed. This promotes knowledge sharing and better code as constant peer reviews are done. Collective code ownership is about how everyone in the project is the owner of the code, meaning anyone can work on any of the application's code, and no one person is responsible for the entire project.
 
 In Extreme Programming, the most important agile principles are:
+
 05) Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+
 06) The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+
 09) Continuous attention to technical excellence and good design enhances agility.
 
-## Waterval
+## Waterfall
 
 The waterfall model, a traditional software development approach, follows a structured and sequential path through distinct phases. It begins with requirements gathering and documentation, followed by the system design phase where architecture and components are meticulously planned.
 
