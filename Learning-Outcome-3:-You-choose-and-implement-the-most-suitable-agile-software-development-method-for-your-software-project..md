@@ -11,7 +11,8 @@ We have been working with the Agile Scrum method for the group project. We have 
 ![image](https://github.com/Marijn459595/characterbuilder/assets/78910777/7e78de96-d392-4e38-9ed8-380ff71dae1a)
 Our kanban board
 
-
+While most user stories are unassigned, the subtasks of a story have been assigned as can be seen here
+![image](https://github.com/Marijn459595/characterbuilder/assets/78910777/9ccf756c-89e0-4004-acaa-41792200b8f3)
 
 ## Extreme Programming
 
