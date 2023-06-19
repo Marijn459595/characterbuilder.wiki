@@ -8,11 +8,7 @@ Recognition is based on theoretically substantiated awareness of cultural differ
 
 Adapt your communication, working, and behaviour styles to reflect project stakeholders from different cultures; Address one of the standard Programming Ethical Guidelines (e.g., ACM Code of Ethics and Professional Conduct) in your work.
 
-# Evidence
-
-## Download character file
-
-In my individual project character builder application, when pressing the download character file button, the system automatically downloads the character file to your downloads folder. This is not very secure and means the user could in theory accidentally download a file onto their system when they accidentally click the download button. In order to prevent this, I have added a confirmation popup to the download character file button. I would have preferred to let the use choose a download location and name for the file, but I am unfortunately unable to get this to work. This means there is now the extra step of confirming the download character file, but there is no way to choose what the file will be named and/ or where the file will be downloaded. This confirmation popup is made using the react-confirm-alert library.
+# Evidence: Cultural Differences
 
 ## What is the Hofstede Cultural Difference model?
 
@@ -73,3 +69,29 @@ Italy has a relatively high IND score, indicating a culture that allows for the 
 ### Conclusion
 
 In conclusion, I think that the Italian values generally work better in a kitchen environment. The Italians focus more on structure and longevity than the Dutch, which works better in a kitchen because the number of orders/ work can quickly get overwhelming without those values.
+
+# Evidence: Ethics
+
+## Download character file
+
+In my individual project character builder application, when pressing the download character file button, the system automatically downloads the character file to your downloads folder. This is not very secure and means the user could in theory accidentally download a file onto their system when they accidentally click the download button. In order to prevent this, I have added a confirmation popup to the download character file button. I would have preferred to let the use choose a download location and name for the file, but I am unfortunately unable to get this to work. This means there is now the extra step of confirming the download character file, but there is no way to choose what the file will be named and/ or where the file will be downloaded. This confirmation popup is made using the react-confirm-alert library.
+
+## What is ethics in software engineering?
+
+Ethics in software engineering refers to the principles and guidelines that govern the professional conduct of software engineers. It involves considering moral and ethical aspects throughout the software development process. Key areas of focus include respecting user privacy, ensuring transparency and accountability, prioritizing user safety, promoting accessibility and inclusivity, respecting intellectual property rights, engaging in ethical decision-making, and upholding professionalism and integrity. By incorporating ethical practices, software engineers contribute to the creation of technology that aligns with societal values and promotes the well-being of individuals and communities.
+
+## Why is ethics important in software engineering? 
+
+Ethics is vital in software engineering due to its numerous benefits. Firstly, it ensures the responsible handling of user privacy, safeguarding personal data and establishing trust in software systems. Secondly, ethics fosters user safety by identifying and mitigating potential risks, particularly in critical domains like healthcare and transportation. Additionally, ethical practices promote accessibility and inclusivity, enabling software to cater to a diverse range of users. Respecting intellectual property rights and copyright laws encourages fairness and innovation within the industry. Ethical decision-making guides engineers in balancing risks, benefits, and consequences, leading to informed choices that prioritize societal well-being. Upholding professionalism and integrity fosters trust with stakeholders and promotes a positive work environment. By integrating ethics, software engineers contribute to the development of trustworthy technology that benefits individuals and society as a whole.
+
+## What do you have to do as a software engineer to address ethical aspects in your work? 
+
+
+To address ethical aspects in your work as a software engineer, prioritize user privacy, mitigate potential risks for user safety, design for accessibility and inclusivity, respect intellectual property rights, make ethical decisions by considering impacts, maintain professionalism, and uphold integrity. By taking these actions, you contribute to ethical software development that respects users, promotes safety, and aligns with societal values.
+
+## How do you know that your ethical considerations match with those of other software engineers? 
+
+To ensure that your ethical considerations align with those of other software engineers, it is essential to engage in open communication and collaboration within the software engineering community. Participate in professional forums, conferences, and online communities where ethical discussions occur. Stay updated with industry standards, guidelines, and best practices related to ethics in software engineering. Actively seek feedback from peers, colleagues, and users to gain diverse perspectives. Additionally, familiarize yourself with established codes of ethics, such as those provided by professional organizations like the ACM or IEEE. By actively engaging with the community and staying informed, you can ensure that your ethical considerations are in line with those of other software engineers, fostering a shared understanding of ethical responsibilities in the field.
+
+## Which ethical aspects play a role in your project? 
+
