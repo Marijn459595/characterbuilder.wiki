@@ -6,11 +6,11 @@ This is the file download for a pdf of the research, but you can also read it be
 
 # How to promote digital file download security
 
-## What is the significance of file download security?
+## What is the significance of file download security? (Library/ Literature Study, Field/ Observation)
 
 Nowadays, a significant portion of people’s lives takes place online, on the internet. This means the internet contains more data than ever about everyone, so ensuring you are always secure while surfing the web is essential. A critical part of this is file download security. Downloading a file allows users to get data onto their computer or phone without manually copying it. This makes it very easy to get all sorts of information. However, users must trust that the file they are downloading is the file they are looking for and not something else entirely. It is increasingly effortless for malicious people to create deceptive files that appear innocent at first glance but include harmful viruses or malware. Because of this, file download security has become a critical concern in protecting users’ devices, sensitive information, and overall online safety. Implementing effective download security measures is vital for preserving data security to foster trust between users and their digital ecosystem.
 
-## What are the risks of downloading files from the internet?
+## What are the risks of downloading files from the internet? (Library/ Literature Study, Field/ Observation)
 
 In today’s digital age, downloading files from the internet exposes users to multiple security threats. By being aware of these threads, one can more effectively ensure their safety while downloading files.
 
@@ -60,7 +60,7 @@ If you accidentally download a piece of malware somewhere and, before realising 
 
 Above all, finding and solving an issue caused by malware will almost always take up a lot of time, causing you to have less time to focus on more productive things. It can even lead to files being lost or destroyed, which will only further increase the time it costs to undo the damage the malware has done.
 
-## What are good practices for developers to ensure safe downloads?
+## What are good practices for developers to ensure safe downloads? (Library/ Best Good and Bad Practices, Library/ Community Research, Library/ Literature Study)
 
 An application developer plays a crucial role in the safety surrounding file downloads. A developer can take a few steps to reduce the risk for their end users significantly.
 
@@ -79,7 +79,7 @@ A file integrity check should be performed before a user downloads a file. This 
 
 Following secure coding practices is essential to minimise the risk of introducing vulnerabilities in the application’s software. Developers should stick to coding standards, use secure coding libraries, and employ techniques such as input validation, output encoding, and parameterised queries to mitigate common security vulnerabilities. If you want to read more about secure coding practices, head to [the Open Source Foundation for Application Security or OWASP](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/).
 
-## What can users do to ensure download safety?
+## What can users do to ensure download safety? (Library/ Best Good and Bad Practices, Library/ Community Research, Library/ Literature Study)
 
 Of course, the responsibility for ensuring safe downloads isn’t all on the shoulder of the developers of an application or website. You can also take steps as a user to ensure you are safe while downloading files.
 
@@ -95,7 +95,7 @@ There are many applications out there that will help keep you safe by scanning f
 
 Make sure you regularly update your operating system. Your operating system receives constant updates, most of which specifically patch out security issues. By ensuring you are always on the newest version, you can be sure your version has the most minor security risks currently available. 
 
-## Example: Minecraft mods
+## Example: Minecraft mods (Library/ Available Product Analysis, Field/ Observation)
 
 Recently, a significant security issue surfaced within the Minecraft modding community. Mods are files that allow you to change a game, either by changing the behaviours of things already in the game or by adding entirely new stuff. Most mods get uploaded to CurseForge, where people can download them to add them to their game. One user had added harmful software to a mod file and uploaded it to CurseForge, where it managed to stay under the radar and not get flagged by the automatic checks that were in place. When someone downloaded this mod file, a virus would install itself on this individual’s computer and start infecting other .jar files. Since the mod this virus was attached to was pretty popular, this virus reached many players. Some players who downloaded this virus were in the modding community. When they continued working on their own mods and reuploaded them to CurseForge, the virus would have already infected the new mod to be reuploaded to CurseForge. This made the virus hard to eradicate as it could thus spread to other mods. This meant that until CurseForge could find a way to ensure the virus was no longer present in any of the mods on the site, there was no way to get rid of the virus entirely. Ultimately, CurseForge created more specific scanners that could find the virus and performed scans on their entire mod database, scanning thousands of files. All flagged files were removed from the site, and the situation finally calmed down. This example is just one of many, to show how easily a virus can spread from computer to computer without anyone knowing it exists in the first place. [(June 2023 - Infected mods detection tool, 2023)](https://support.curseforge.com/en/support/solutions/articles/9000228509-june-2023-infected-mods-detection-tool/)
 
