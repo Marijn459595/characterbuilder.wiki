@@ -14,6 +14,8 @@ I have done multiple user tests to improve my website. You'll be able to read mo
 
 ![C4 System Context Diagram](https://github.com/Marijn459595/characterbuilder/assets/78910777/04c44c41-cce8-4252-8fd5-d08dd55c7a13)
 
+The system context diagram shows that 
+
 ### Level 2: Container diagram
 
 ![C4 Container Diagram](https://github.com/Marijn459595/characterbuilder/assets/78910777/8b92a291-4d4f-4a86-b452-2abf5dd75ce4)
